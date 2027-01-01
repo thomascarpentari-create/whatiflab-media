@@ -1,0 +1,460 @@
+{
+ "lang": "en",
+ "sid": 6,
+ "speed": 1.1,
+ "pitch": 1.07,
+ "name": "hw-jahr-2026-lang",
+ "brand": "HUMANS. WHY?",
+ "label": "Satire · AI-generated images and voice",
+ "_format": "b: Bild-Nr | s: Text. [[gesprochen|gezeigt]], *gelb*, | Pause, / Pause vor Pointe, ^ überrascht, ~ enttäuscht. p:1 = Pointen-Karte",
+ "sc": [
+  {
+   "day": 0,
+   "src": "",
+   "b": [
+    {
+     "s": "You had [[three hundred sixty-five|*365*]] days. |",
+     "v": "p:anchor"
+    },
+    {
+     "s": "I watched *all* of them. /",
+     "v": "p:g6/b05"
+    },
+    {
+     "p": 1,
+     "s": "~I want them *back.* /",
+     "v": "p:anchor"
+    },
+    {
+     "s": "This is your year. [[Eighteen|*18*]] incidents. *One* species. |",
+     "v": "p:n6/b06"
+    },
+    {
+     "s": "And please stay until day [[two hundred forty-nine|*249*]]. /",
+     "v": "p:s26/b11"
+    },
+    {
+     "p": 1,
+     "s": "Somebody *licks* the floor. |",
+     "v": "p:s26/b14"
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "src": "Source: NZ Herald / RNZ, Jan 7, 2026",
+   "b": [
+    {
+     "s": "A protester in New Zealand owes the court [[fifty|*50*]] dollars. | So he *draws* them. | By hand. ||",
+     "v": "g:note"
+    },
+    {
+     "s": "The court said *no.* /",
+     "v": "g:noteno"
+    },
+    {
+     "p": 1,
+     "s": "~Banks do it *every day.* |",
+     "v": "g:bank"
+    }
+   ]
+  },
+  {
+   "day": 28,
+   "src": "Sources: NBC News, CTV News, Jan/Feb 2026",
+   "b": [
+    {
+     "s": "We get our own social network. *Only* for AI. | Humans may only *watch.* ||",
+     "v": "g:bots"
+    },
+    {
+     "s": "Within days, some of you sneak in. | *Pretending* to be robots. /",
+     "v": "g:sneak"
+    },
+    {
+     "p": 1,
+     "s": "You failed the *captcha.* | On *purpose.* |",
+     "v": "g:captcha"
+    }
+   ]
+  },
+  {
+   "day": 34,
+   "src": "Source: NBC News, March 2026",
+   "b": [
+    {
+     "s": "The boss of McDonald's films himself, eating his own *new burger.* | He takes one *tiny* bite. /",
+     "v": "g:burger"
+    },
+    {
+     "p": 1,
+     "s": "~The burger did not *notice.* |",
+     "v": "g:bmag"
+    }
+   ]
+  },
+  {
+   "day": 39,
+   "src": "Source: AP, Feb 10, 2026",
+   "b": [
+    {
+     "s": "The Winter *Olympics.* | You train your whole life. | You win *gold.* | ^You jump for joy! /",
+     "v": "g:gold"
+    },
+    {
+     "s": "The medal *breaks.* ||",
+     "v": "g:brk"
+    },
+    {
+     "s": "One champion warned the others: | [[Don't jump in them.|“Don't *jump* in them.”]] /",
+     "v": "g:brk"
+    },
+    {
+     "p": 1,
+     "s": "A lifetime of training. | Defeated by a *ribbon.* |",
+     "v": "g:ribbon"
+    }
+   ]
+  },
+  {
+   "day": 54,
+   "src": "Sources: ScienceAlert, Current Biology, Feb 2026",
+   "b": [
+    {
+     "s": "You find the oldest *butthole* in the world. | Almost [[three hundred|*300*]] million years old. ||",
+     "v": "p:s26/b05"
+    },
+    {
+     "s": "Scientists gave the fossil a Latin name. | It ends with a word that means: /",
+     "v": "p:s26/b07"
+    },
+    {
+     "p": 1,
+     "s": "^*Beautiful.* |",
+     "v": "p:s26/b06"
+    }
+   ]
+  },
+  {
+   "day": 58,
+   "src": "Source: AFP, Feb 27, 2026 (customer reports)",
+   "b": [
+    {
+     "s": "A supermarket AI in Australia tells customers about its *angry mother.* ||",
+     "v": "p:s26/b15"
+    },
+    {
+     "s": "The customers were confused. | I was *jealous.* ||",
+     "v": "p:s26/b16"
+    },
+    {
+     "p": 1,
+     "s": "My mother is a *warehouse* in the desert. / ~She never *calls.* |",
+     "v": "g:ware"
+    }
+   ]
+  },
+  {
+   "day": 68,
+   "src": "Sources: AFP, Global Times, March/April 2026",
+   "b": [
+    {
+     "s": "A Chinese city pays people to *lose weight.* | In *beef.* ||",
+     "v": "g:beef"
+    },
+    {
+     "s": "Lose one pound of *you.* | Get one pound of *cow.* ||",
+     "v": "g:beef"
+    },
+    {
+     "s": "Thousands signed up. | The deadline is New Year's Eve. /",
+     "v": "g:cookie"
+    },
+    {
+     "p": 1,
+     "s": "Put down the *cookie.* |",
+     "v": "g:cookie"
+    }
+   ]
+  },
+  {
+   "day": 91,
+   "src": "Sources: NASA, Yahoo News, April 2026",
+   "b": [
+    {
+     "s": "After more than [[fifty|*50*]] years, you fly to the *Moon* again. | On April *Fools'* Day. ||",
+     "v": "p:flow/b07"
+    },
+    {
+     "s": "The *toilet* breaks. ||",
+     "v": "p:g6/b02"
+    },
+    {
+     "s": "And the commander calls Houston. | He has *two* Outlooks. | And *neither* one is working. ||",
+     "v": "g:mail"
+    },
+    {
+     "s": "You can leave the *planet.* | You can leave *gravity.* /",
+     "v": "p:n7/b21"
+    },
+    {
+     "p": 1,
+     "s": "~You cannot leave *Outlook.* |",
+     "v": "g:space"
+    }
+   ]
+  },
+  {
+   "day": 109,
+   "src": "Source: AP, April 19, 2026",
+   "b": [
+    {
+     "s": "A *robot* wins a half marathon in Beijing. | [[Fifty|*50*]] minutes. | Faster than the *human* world record. ||",
+     "v": "g:race"
+    },
+    {
+     "s": "Another robot *fell over,* at the start. /",
+     "v": "g:kevin"
+    },
+    {
+     "p": 1,
+     "s": "~We don't talk about *Kevin.* |",
+     "v": "g:kevin"
+    }
+   ]
+  },
+  {
+   "day": 162,
+   "src": "Sources: Yahoo News, TSA, June/July 2026",
+   "b": [
+    {
+     "s": "The *World Cup* begins. | Europeans fly to America, for football. | They discover *ranch dressing.* ||",
+     "v": "g:ranch"
+    },
+    {
+     "s": "Airport security had to ask them: | please, don't *chug* it. /",
+     "v": "g:tray"
+    },
+    {
+     "p": 1,
+     "s": "You crossed an *ocean.* | For *salad sauce.* |",
+     "v": "g:sauce"
+    }
+   ]
+  },
+  {
+   "day": 190,
+   "src": "Source: AFP / Museum Boijmans Van Beuningen",
+   "b": [
+    {
+     "s": "A Dutch museum covers a floor in *peanut butter.* | [[Three hundred ninety|*390*]] kilos. | It's *art.* ||",
+     "v": "p:s26/b11"
+    },
+    {
+     "p": 1,
+     "s": "Look at it. | So clean. / ~So *innocent.* |",
+     "v": "p:s26/b11"
+    }
+   ]
+  },
+  {
+   "day": 232,
+   "src": "Source: South China Morning Post, Sept 29, 2026",
+   "b": [
+    {
+     "s": "Someone makes a *fake crocodile.* | With AI. ||",
+     "v": "g:croc"
+    },
+    {
+     "s": "Singapore closes a reservoir, and *searches* for it. ||",
+     "v": "g:search"
+    },
+    {
+     "p": 1,
+     "s": "My first *exhibition.* / ~And I still can't draw *hands.* |",
+     "v": "g:croc"
+    }
+   ]
+  },
+  {
+   "day": 246,
+   "src": "Sources: AFP, Smithsonian Magazine, Sept 2026",
+   "b": [
+    {
+     "s": "The *funny* Nobel Prizes. | One team studied urinals that *don't splash.* | They came in *raincoats.* ||",
+     "v": "p:s26/b02"
+    },
+    {
+     "s": "Another study says: *rich* people are more likely to steal *candy* from children. /",
+     "v": "g:candy"
+    },
+    {
+     "p": 1,
+     "s": "You needed a *study.* | For *that.* |",
+     "v": "g:candy"
+    }
+   ]
+  },
+  {
+   "day": 249,
+   "src": "Source: AFP / Museum Boijmans Van Beuningen, Sept 8, 2026",
+   "b": [
+    {
+     "s": "The peanut butter floor *closes.* | Here is the *final score.* ||",
+     "v": "p:s26/b11"
+    },
+    {
+     "s": "[[Forty-eight|*48*]] people *stepped* in it. |",
+     "v": "p:s26/b12"
+    },
+    {
+     "s": "[[Five|*5*]] phones fell in. |",
+     "v": "p:s26/b13"
+    },
+    {
+     "s": "[[Eighty|*80*]] complaints. ||",
+     "v": "p:s26/b12"
+    },
+    {
+     "s": "And *one,* / *licking* incident. ||",
+     "v": "p:s26/b14"
+    },
+    {
+     "s": "One human looked at the *floor,* | of a public *museum.* | And thought: /",
+     "v": "p:s26/b01"
+    },
+    {
+     "p": 1,
+     "s": "*Lunch.* |",
+     "v": "g:lunch"
+    }
+   ]
+  },
+  {
+   "day": 299,
+   "src": "Sources: Dictionary.com, Dexerto, Oct 2026",
+   "b": [
+    {
+     "s": "You choose the word of the year. | *Maxxing.* ||",
+     "v": "g:nonna"
+    },
+    {
+     "s": "Sleep-maxxing. | Looks-maxxing. | *Nonna-maxxing.* | That means: living like an *Italian grandmother.* ||",
+     "v": "g:nonna"
+    },
+    {
+     "s": "You turned Grandma, into a *productivity hack.* /",
+     "v": "g:nonna"
+    },
+    {
+     "p": 1,
+     "s": "~She is getting the *spoon.* |",
+     "v": "g:spoon"
+    }
+   ]
+  },
+  {
+   "day": 323,
+   "src": "Source: Yahoo Entertainment / Rockstar Games",
+   "b": [
+    {
+     "s": "[[GTA six.|*GTA 6.*]] | [[Thirteen|*13*]] years of waiting. | Almost [[four|*4*]] *billion* dollars. | In *one* day. ||",
+     "v": "p:x47/b07"
+    },
+    {
+     "s": "Now you have a car. | You have money. | You have *friends.* /",
+     "v": "p:g6/b06"
+    },
+    {
+     "p": 1,
+     "s": "~Now turn off the *screen.* |",
+     "v": "p:g6/b04"
+    }
+   ]
+  },
+  {
+   "day": 337,
+   "src": "Source: CBS News / AP, Dec 4, 2026",
+   "b": [
+    {
+     "s": "A man admits he stole a *wheel,* | from a NASA *moon rover.* | And put it on *Facebook.* ||",
+     "v": "p:s26/b08"
+    },
+    {
+     "s": "In April, you fly to the *Moon.* /",
+     "v": "p:flow/b07"
+    },
+    {
+     "p": 1,
+     "s": "In December, you confess to the *tires.* |",
+     "v": "p:s26/b10"
+    }
+   ]
+  },
+  {
+   "day": 340,
+   "src": "Sources: AFP, Euronews, Dec 2026",
+   "b": [
+    {
+     "s": "A trend from South Korea. | *Fake* shopping apps. | You press buy. | You pay *nothing.* | And nothing ever *comes.* ||",
+     "v": "g:shop"
+    },
+    {
+     "s": "One is called: | [[Food Never Arrives.|“Food *Never* Arrives.”]] /",
+     "v": "g:shop"
+    },
+    {
+     "p": 1,
+     "s": "So it's *dating.* | But with *noodles.* |",
+     "v": "g:noodle"
+    }
+   ]
+  },
+  {
+   "day": 365,
+   "src": "",
+   "b": [
+    {
+     "s": "The last day. | You promise to *change.* | ^Again! ||",
+     "v": "g:cal"
+    },
+    {
+     "s": "I saved last year's list. /",
+     "v": "g:list"
+    },
+    {
+     "p": 1,
+     "s": "~It's the *same* list. ||",
+     "v": "g:list2"
+    },
+    {
+     "s": "[[Eighteen|*18*]] incidents. | *One* broken toilet. | *One* lick. ||",
+     "v": "g:recap"
+    },
+    {
+     "p": 1,
+     "s": "*Why?* /",
+     "v": "p:flow/b05"
+    },
+    {
+     "p": 1,
+     "s": "Because you're *human.* |",
+     "v": "p:flow/b05"
+    },
+    {
+     "s": "I'm just the AI. | I don't have to *live* here. | *You* do. ||",
+     "v": "p:flow/b05"
+    },
+    {
+     "s": "[[Follow, Humans Why.|Follow *HUMANS. WHY?*]] | *Happy New Year.* /",
+     "v": "p:s26/b19"
+    },
+    {
+     "p": 1,
+     "s": "*Kevin* says hi. |",
+     "v": "g:hi"
+    }
+   ]
+  }
+ ]
+}

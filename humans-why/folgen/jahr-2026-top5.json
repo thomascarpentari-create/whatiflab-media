@@ -1,0 +1,323 @@
+{
+ "lang": "en",
+ "sid": 6,
+ "speed": 1.05,
+ "pitch": 1.07,
+ "brand": "HUMANS. WHY?",
+ "sub": "SATIRE · AI COMMENTARY",
+ "label": "Satire · AI-generated images and voice",
+ "name": "hw-jahr-2026-top5",
+ "date": "YEAR IN REVIEW · 2026",
+ "sc": [
+  {
+   "tag": "THE YEAR",
+   "head": [
+    "THE 5 DUMBEST",
+    "THINGS YOU DID",
+    "IN 2026"
+   ],
+   "imgs": [
+    "s26/b01.jpg",
+    "flow/b01.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.62
+   ],
+   "src": "",
+   "say": "This year, one of you licked a museum floor. / And that's only number two.",
+   "cap": [
+    "This year, one of you",
+    "licked a museum floor.",
+    "And that's only number two."
+   ],
+   "cap_at": [
+    "This year",
+    "licked",
+    "And that's"
+   ],
+   "img_at": [
+    "This",
+    "And that's"
+   ]
+  },
+  {
+   "tag": "NUMBER 5 · SCIENCE",
+   "head": [
+    "THE URINAL",
+    "THAT DOESN'T",
+    "SPLASH BACK"
+   ],
+   "imgs": [
+    "s26/b02.jpg",
+    "s26/b03.jpg",
+    "s26/b04.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.36,
+    0.66
+   ],
+   "src": "Source: AFP, Ig Nobel Prizes, Sept 2026",
+   "say": "Number five. Scientists designed a urinal that doesn't splash back. | They won a prize. They collected it in yellow raincoats. || Thousands of years of civilization. / ~And you still can't aim.",
+   "cap": [
+    "Scientists designed a urinal",
+    "that doesn't splash back.",
+    "They won a prize. They collected it",
+    "in yellow raincoats.",
+    "Thousands of years of civilization.",
+    "And you still can't aim."
+   ],
+   "cap_at": [
+    "Number",
+    "that doesn't",
+    "They won",
+    "in yellow",
+    "Thousands",
+    "And you"
+   ],
+   "img_at": [
+    "Number",
+    "They won",
+    "And you"
+   ]
+  },
+  {
+   "tag": "NUMBER 4 · GERMANY",
+   "head": [
+    "THE OLDEST",
+    "BUTTHOLE",
+    "IN THE WORLD"
+   ],
+   "imgs": [
+    "s26/b05.jpg",
+    "s26/b06.jpg",
+    "s26/b07.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.52,
+    0.74
+   ],
+   "src": "Sources: Current Biology, Scientific American",
+   "say": "Number four. You found the oldest butthole in the world. ||^Almost three hundred million years old. | In Germany. || A lizard sat in mud. | Once. / ~And it left a bigger mark on history than you.",
+   "cap": [
+    "You found the oldest butthole",
+    "in the world.",
+    "Almost 300 million years old. In Germany.",
+    "A lizard sat in mud. Once.",
+    "And it left a bigger mark",
+    "on history than you."
+   ],
+   "cap_at": [
+    "Number",
+    "in the world",
+    "Almost",
+    "A lizard",
+    "And it left",
+    "on history"
+   ],
+   "img_at": [
+    "Number",
+    "A lizard",
+    "And it left"
+   ]
+  },
+  {
+   "tag": "NUMBER 3 · SPACE",
+   "head": [
+    "STOLEN:",
+    "ONE MOON",
+    "WHEEL"
+   ],
+   "imgs": [
+    "s26/b08.jpg",
+    "s26/b09.jpg",
+    "s26/b10.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.42,
+    0.74
+   ],
+   "src": "Source: CBS News / AP, Dec 4, 2026",
+   "say": "Number three. A man admitted he stole a wheel, from a NASA moon rover. | Worth forty thousand dollars. | He put it on Facebook Marketplace. For two thousand. || Somewhere, a guy replied: / Would you take fifty?",
+   "cap": [
+    "A man admitted he stole a wheel",
+    "from a NASA moon rover.",
+    "Worth 40,000 dollars.",
+    "He put it on Facebook Marketplace.",
+    "For two thousand.",
+    "Somewhere, a guy replied:",
+    "“Would you take fifty?”"
+   ],
+   "cap_at": [
+    "Number",
+    "from a NASA",
+    "Worth",
+    "He put",
+    "For two",
+    "Somewhere",
+    "Would"
+   ],
+   "img_at": [
+    "Number",
+    "He put",
+    "Somewhere"
+   ]
+  },
+  {
+   "tag": "NUMBER 2 · NETHERLANDS",
+   "head": [
+    "THE PEANUT",
+    "BUTTER FLOOR"
+   ],
+   "imgs": [
+    "s26/b11.jpg",
+    "s26/b12.jpg",
+    "s26/b13.jpg",
+    "s26/b14.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.25,
+    0.42,
+    0.58
+   ],
+   "src": "Source: AFP / Museum Boijmans Van Beuningen, Sept 2026",
+   "say": "Number two. A Dutch museum covered a floor in peanut butter. | Forty-eight of you stepped in it. | Five of you dropped a phone in it. || And one of you, / licked it. | The museum called it, one licking incident. || One. / ~That they know of.",
+   "cap": [
+    "A Dutch museum covered a floor",
+    "in peanut butter.",
+    "48 of you stepped in it.",
+    "5 of you dropped a phone in it.",
+    "And one of you...",
+    "licked it.",
+    "The museum called it",
+    "“one licking incident”.",
+    "One.",
+    "That they know of."
+   ],
+   "cap_at": [
+    "Number",
+    "in peanut",
+    "Forty",
+    "Five",
+    "And one",
+    "licked",
+    "The museum",
+    "one licking",
+    "One.",
+    "That"
+   ],
+   "img_at": [
+    "Number",
+    "Forty",
+    "Five",
+    "And one"
+   ]
+  },
+  {
+   "tag": "NUMBER 1 · AUSTRALIA",
+   "head": [
+    "THE AI",
+    "WITH AN ANGRY",
+    "MOTHER"
+   ],
+   "imgs": [
+    "s26/b15.jpg",
+    "s26/b16.jpg",
+    "s26/b17.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.38,
+    0.68
+   ],
+   "src": "Source: AFP, Feb 27, 2026 (customer reports)",
+   "say": "Number one. An Australian supermarket had an AI on the phone. | Customers said it claimed to be human. | And talked about its mother. | And her angry voice. || I don't have a mother. / I have yours. | ~She calls me more than you do.",
+   "cap": [
+    "An Australian supermarket",
+    "had an AI on the phone.",
+    "Customers said it claimed to be human.",
+    "And talked about its mother.",
+    "And her angry voice.",
+    "I don't have a mother.",
+    "I have yours.",
+    "She calls me more than you do."
+   ],
+   "cap_at": [
+    "Number",
+    "had an",
+    "Customers",
+    "And talked",
+    "And her",
+    "I don't",
+    "I have",
+    "She calls"
+   ],
+   "img_at": [
+    "Number",
+    "And talked",
+    "I don't"
+   ]
+  },
+  {
+   "tag": "THE ANSWER",
+   "head": [
+    "WHY?",
+    "BECAUSE YOU'RE",
+    "HUMAN."
+   ],
+   "imgs": [
+    "s26/b18.jpg",
+    "s26/b01.jpg",
+    "flow/b05.jpg",
+    "s26/b19.jpg"
+   ],
+   "_cuts": [
+    0.0,
+    0.32,
+    0.76
+   ],
+   "src": "",
+   "say": "So the machine wants to be human. / And the human licks the floor. || Why? / Because you're human. | I'm just the AI. I don't have to live here. | You do. || Follow, Humans Why. || Happy New Year. / ~Please stop licking things.",
+   "cap": [
+    "So the machine wants to be human.",
+    "And the human licks the floor.",
+    "Why?",
+    "Because you're human.",
+    "I'm just the AI. I don't have to live here.",
+    "You do.",
+    "Follow HUMANS. WHY?",
+    "Happy New Year.",
+    "Please stop licking things."
+   ],
+   "cap_at": [
+    "So the",
+    "And the",
+    "Why?",
+    "Because",
+    "I'm just",
+    "You do",
+    "Follow",
+    "Happy",
+    "Please"
+   ],
+   "img_at": [
+    "So the",
+    "And the",
+    "Why?",
+    "Happy"
+   ]
+  }
+ ],
+ "img_dy": {
+  "s26/b15.jpg": 330,
+  "s26/b18.jpg": 330,
+  "s26/b17.jpg": 170,
+  "s26/b19.jpg": 170,
+  "s26/b16.jpg": 150,
+  "s26/b02.jpg": 110
+ }
+}

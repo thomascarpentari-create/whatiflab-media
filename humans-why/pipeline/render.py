@@ -99,6 +99,10 @@ def grad():
 GM=grad(); BLK=Image.new('RGB',(W,H),(8,8,10))
 def bgimg(path,t,T):
     if path not in BGC: BGC[path]=Image.open(path).convert('RGB').resize((1210,2168),Image.LANCZOS).crop((11,9,1199,2121))
+    # img_dy: Bild um n Pixel nach unten schieben, damit die Überschrift kein Gesicht verdeckt
+    dy=CFG.get('img_dy',{}).get(path,0)
+    if dy and (path,'dy') not in BGC:
+        s=Image.new('RGB',BGC[path].size,(8,8,10)); s.paste(BGC[path],(0,dy)); BGC[path]=s; BGC[(path,'dy')]=1
     b=BGC[path]; z=1.0+0.10*(t/T); cw,ch=1188/ (1.1/ z) if False else 1080*1.1/z, 1920*1.1/z
     x=(1188-cw)/2; y=(2112-ch)/2
     im=b.resize((W,H),Image.BILINEAR,box=(x,y,x+cw,y+ch))
@@ -124,7 +128,7 @@ def frame(sc,t,T):
     # captions
     n=len(sc['cap']); tot=sum(len(c) for c in sc['cap']); acc=0; cur=0
     for i,c in enumerate(sc['cap']):
-        if t>=(T-PAD)*acc/tot: cur=i
+        if (t>=sc['cap_t'][i]) if 'cap_t' in sc else (t>=(T-PAD)*acc/tot): cur=i
         acc+=len(c)
     c=sc['cap'][cur]; f=P(50)
     while d.textlength(c,font=f)>W-160: f=P(f.size-2)
